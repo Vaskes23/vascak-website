@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matyas Vascak — About</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#1D231C',
+            forest: '#273026',
+            olive: '#4E6D0B',
+          },
+          fontFamily: {
+            geist: ['Geist', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Geist', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-forest">
+
+  <!-- NAVIGATION -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white">
+    <div class="flex items-start justify-between gap-4 px-4 pt-4 pb-3">
+      <a href="index.html" aria-label="Matyas Vascak homepage" class="pt-0.5">
+        <span class="hidden md:block text-xl text-black tracking-[-0.48px] leading-tight">Matyas Vascak</span>
+        <span class="md:hidden text-xl text-black tracking-[-0.48px] leading-tight">MV</span>
+      </a>
+      <nav class="hidden md:flex flex-col items-end">
+        <a href="gallery.html" class="py-0.5 text-2xl text-black leading-tight tracking-[-0.48px] hover:opacity-60 transition-opacity">Work</a>
+        <a href="services.html" class="py-0.5 text-2xl text-black leading-tight tracking-[-0.48px] hover:opacity-60 transition-opacity">About</a>
+        <a href="assets/CV/MATYAS VASCAK.pdf" target="_blank" rel="noopener" class="py-0.5 text-2xl text-black leading-tight tracking-[-0.48px] hover:opacity-60 transition-opacity">CV</a>
+      </nav>
+      <button id="nav-toggle" class="md:hidden pt-1 flex flex-col gap-1.5" aria-label="Toggle navigation">
+        <span class="block w-6 h-0.5 bg-black"></span>
+        <span class="block w-6 h-0.5 bg-black"></span>
+        <span class="block w-6 h-0.5 bg-black"></span>
+      </button>
+    </div>
+    <nav id="mobile-nav" class="hidden flex-col bg-white px-4 pb-4 border-t border-gray-100">
+      <a href="gallery.html" class="py-2 text-2xl text-black text-right block tracking-[-0.48px]">Work</a>
+      <a href="services.html" class="py-2 text-2xl text-black text-right block tracking-[-0.48px]">About</a>
+      <a href="assets/CV/MATYAS VASCAK.pdf" target="_blank" rel="noopener" class="py-2 text-2xl text-black text-right block tracking-[-0.48px]">CV</a>
+    </nav>
+  </header>
+  <div class="h-[61px]"></div>
+
+  <!-- PAGE TITLE BAR -->
+  <div class="border-t border-forest px-4 pt-[56px] pb-5">
+    <span class="text-base text-forest tracking-[-0.32px] leading-tight">ABOUT</span>
+  </div>
+
+  <main>
+
+    <!-- HOW WE WORK SECTION -->
+    <section class="px-6 pt-8 pb-16 md:pt-[132px] md:pb-24">
+      <div class="max-w-[650px]">
+        <h2 class="text-base text-forest tracking-[-0.32px] leading-[1.3] mb-4 md:mb-6">About Me</h2>
+        <p class="text-base text-forest tracking-[-0.32px] leading-[1.3] mb-4">
+          I'm Matyas Vascak, a software engineer from Prague specializing in Apple platforms — iOS and visionOS. With hands-on experience at Volkswagen and E.ON/TUM, I build scalable, high-quality applications that blend elegant UI with robust backend systems.
+        </p>
+        <p class="text-base text-forest tracking-[-0.32px] leading-[1.3]">
+          I thrive in multinational environments, having studied and worked across Prague, Munich, and Hong Kong. I founded the first Claude Builder Club in Czech Republic, competed in hackathons (Anthropic, Google 4th, Helsing, AWS), and bring the same drive to every project I take on.
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICES LIST SECTION -->
+    <section class="px-6 pb-16 md:pb-24">
+      <div class="max-w-[1232px]">
+
+        <!-- SERVICES INCLUDE header -->
+        <div class="mb-5 md:mb-6">
+          <p class="text-base text-forest tracking-[-0.32px] leading-tight">SKILLS &amp; EXPERIENCE</p>
+        </div>
+
+        <!-- Service rows container: on desktop, offset to right half -->
+        <div class="xl:ml-[50%]">
+
+          <!-- Row 1: Design -->
+          <div class="border-t border-forest py-5 flex flex-col md:flex-row md:gap-10">
+            <div class="md:w-[275px] shrink-0 mb-4 md:mb-0">
+              <p class="text-base text-forest tracking-[-0.32px] leading-[1.3] mb-1">iOS &amp; visionOS Development</p>
+              <a href="mailto:matyasvascak@gmail.com" class="text-base text-forest tracking-[-0.32px] leading-[1.3] underline underline-offset-2 hover:opacity-60 transition-opacity">Get in touch</a>
+            </div>
+            <div class="flex-1 text-base text-forest tracking-[-0.32px] leading-[1.3] space-y-2">
+              <p><span class="font-medium">Swift &amp; MVVM:</span> Building structured, maintainable iOS and visionOS apps following Apple's Human Interface Guidelines.</p>
+              <p><span class="font-medium">ARKit &amp; Mixed Reality:</span> Developing spatial experiences for Apple Vision Pro, including 3D model capture and AR annotation.</p>
+              <p><span class="font-medium">Cross-platform iOS:</span> Architecting reusable features that work across multiple app brands, reducing duplication.</p>
+              <p><span class="font-medium">App Store delivery:</span> Shipping production apps via two-week agile sprints with QA and partner coordination.</p>
+            </div>
+          </div>
+
+          <!-- Row 2: Build -->
+          <div class="border-t border-forest py-5 flex flex-col md:flex-row md:gap-10">
+            <div class="md:w-[275px] shrink-0 mb-4 md:mb-0">
+              <p class="text-base text-forest tracking-[-0.32px] leading-[1.3] mb-1">Fullstack &amp; Backend</p>
+              <a href="mailto:matyasvascak@gmail.com" class="text-base text-forest tracking-[-0.32px] leading-[1.3] underline underline-offset-2 hover:opacity-60 transition-opacity">Get in touch</a>
+            </div>
+            <div class="flex-1 text-base text-forest tracking-[-0.32px] leading-[1.3] space-y-2">
+              <p><span class="font-medium">Python &amp; FastAPI:</span> Building scalable REST APIs with clean, documented interfaces and versioned deployments.</p>
+              <p><span class="font-medium">Docker &amp; Kubernetes:</span> Containerising and orchestrating services on Google Cloud with CI/CD pipelines.</p>
+              <p><span class="font-medium">TypeScript &amp; C++:</span> Writing typed frontend logic and performance-critical components.</p>
+              <p><span class="font-medium">PostgreSQL &amp; GCP:</span> Designing reliable data storage and cloud-native infrastructure at scale.</p>
+            </div>
+          </div>
+
+          <!-- Row 3: Maintain -->
+          <div class="border-t border-forest py-5 flex flex-col md:flex-row md:gap-10">
+            <div class="md:w-[275px] shrink-0 mb-4 md:mb-0">
+              <p class="text-base text-forest tracking-[-0.32px] leading-[1.3] mb-1">Collaboration &amp; Process</p>
+              <a href="mailto:matyasvascak@gmail.com" class="text-base text-forest tracking-[-0.32px] leading-[1.3] underline underline-offset-2 hover:opacity-60 transition-opacity">Get in touch</a>
+            </div>
+            <div class="flex-1 text-base text-forest tracking-[-0.32px] leading-[1.3] space-y-2">
+              <p><span class="font-medium">Agile workflows:</span> Delivering in two-week sprints, using Git, PR reviews, and issue tracking in multinational teams.</p>
+              <p><span class="font-medium">Multinational teams:</span> Collaborated across Munich, Prague, and Hong Kong with teams of up to 8 people.</p>
+              <p><span class="font-medium">AI-assisted development:</span> Experienced with Claude Code and AI tooling to accelerate development and reduce overhead.</p>
+              <p><span class="font-medium">Languages:</span> Czech &amp; Slovak (native), English (C1 Cambridge), German (A2, continuing).</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white">
+    <div class="px-6 md:px-10 pt-10">
+      <div class="flex flex-col sm:flex-row items-start justify-between gap-8">
+        <span class="text-xl text-white tracking-[-0.48px] leading-tight">Matyas Vascak</span>
+        <div class="flex flex-col sm:flex-row gap-8 md:gap-16 text-base leading-[1.3]">
+          <div class="flex flex-col gap-1">
+            <a href="index.html" class="text-white hover:opacity-60 transition-opacity">Home</a>
+            <a href="services.html" class="text-white hover:opacity-60 transition-opacity">About</a>
+            <a href="gallery.html" class="text-white hover:opacity-60 transition-opacity">Work</a>
+          </div>
+          <div class="flex flex-col gap-8 md:gap-10">
+            <div>
+              Prague 110 00<br>
+              Czech Republic
+            </div>
+            <div class="flex flex-col gap-1">
+              <span>matyasvascak@gmail.com</span>
+              <a href="tel:+420725868827" class="text-white hover:opacity-60 transition-opacity">+420 725 868 827</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="flex items-end justify-between px-6 md:px-10 py-10 mt-24 md:mt-40 xl:mt-60">
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/6nfxqzwgxq" target="_blank" rel="noopener" aria-label="X (Twitter)"><img src="assets/images/x.svg" alt="X" class="h-4"></a>
+        <a href="https://www.linkedin.com/in/matyas-vascak/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="assets/images/linkedin.svg" alt="LinkedIn" class="h-4"></a>
+        <a href="https://github.com/Vaskes23" target="_blank" rel="noopener" aria-label="GitHub"><img src="assets/images/github.svg" alt="GitHub" class="h-4"></a>
+      </div>
+      <p class="text-sm tracking-tight">© 2025 All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('nav-toggle').addEventListener('click', () => {
+      const nav = document.getElementById('mobile-nav');
+      nav.classList.toggle('hidden');
+      nav.classList.toggle('flex');
+    });
+  </script>
+</body>
+</html>
